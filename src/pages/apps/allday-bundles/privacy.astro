@@ -8,7 +8,7 @@ const title = "Allday Bundles privacy policy · bocc(dot)dev";
 const seoTitle = "Allday Bundles privacy policy";
 const seoDescription =
 	"What the Allday Bundles Shopify app does with information when a store installs it.";
-const updated = "24 November 2026";
+const updated = "16 December 2026";
 ---
 
 <Layout {title} {seoTitle} {seoDescription}>
@@ -38,16 +38,29 @@ const updated = "24 November 2026";
 				are never sent to us and we keep no copy of them.
 			</p>
 			<p>
-				The app's Admin page reads the store's bundle discount and the names
-				of the products in it, and shows them to the staff member who opened
-				it. Nothing it reads is stored.
+				The app's Admin page is where store staff manage bundles. It talks to
+				Shopify straight from the staff member's browser, so what it reads
+				and saves goes between that browser and Shopify, never through us.
+				It reads the store's currency, its bundles, its discounts (to check
+				the bundle discount is set up and spot others that could clash), and
+				the names and prices of the products and collections in each bundle.
+				Staff choose products with Shopify's own product picker.
 			</p>
 
-			<h2 class="font-medium text-lg pt-4">What the app stores</h2>
+			<h2 class="font-medium text-lg pt-4">What the app saves</h2>
 			<p>
-				Nothing about customers. The only thing the app keeps is its bundle
-				configuration, which is stored by Shopify in the store's own discount
-				settings and contains products and savings, not people.
+				Nothing about customers. When staff create, edit or delete a bundle,
+				the app saves it as a Bundle entry in the store's own content
+				(Content, Metaobjects), and sets up that entry type the first time.
+				It then writes the bundle savings to the store's bundle discount,
+				creating the discount the first time there is a bundle to put in it.
+				Turning bundles off or on changes that discount's status.
+			</p>
+			<p>
+				All of this lives in the store's own Shopify data and holds products,
+				bundle names and savings, not people. We keep no copy. If a store
+				uninstalls the app, its Bundle entries stay in the store for staff to
+				keep or delete.
 			</p>
 
 			<h2 class="font-medium text-lg pt-4">Hosting</h2>
@@ -57,15 +70,18 @@ const updated = "24 November 2026";
 				(such as IP address and time) for security and reliability, under
 				<a class="underline" href="https://www.cloudflare.com/privacypolicy/"
 					>Cloudflare's own privacy policy</a
-				>. Our logs record the type of request only, never its contents.
+				>. When the Admin page opens, our server checks the staff member's
+				Shopify session with Shopify and keeps nothing from it. Our logs
+				record the type of request only, never its contents.
 			</p>
 
 			<h2 class="font-medium text-lg pt-4">Data requests</h2>
 			<p>
 				Shopify sends every app a notice when a customer asks to see or
 				delete their data, or when a store uninstalls. Because the app holds
-				no customer or shop data, there is nothing to send or delete, and we
-				confirm that to Shopify.
+				no customer data, and keeps no shop data outside the store's own
+				Shopify account, there is nothing to send or delete, and we confirm
+				that to Shopify.
 			</p>
 
 			<h2 class="font-medium text-lg pt-4">Contact</h2>
